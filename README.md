@@ -142,10 +142,10 @@ Industrial PLC/HMI automation system developed using <strong>Unitronics UniLogic
 
 <tr>
 <td>
-🚨 <strong>CTS Dual-Tester Safety & Monitoring System</strong>
+🚨 <a href="https://github.com/Moon765/Safety-and-Control-for-TCS-Testing"><strong>Safety and Control System for TCS Testing</strong></a>
 </td>
 <td>
-PLC-based test-station monitoring and operator warning system developed using <strong>Unitronics UniLogic and Ladder Logic</strong> for dual CTS Sentinel iX5 pressure-decay testers. Features real-time test-state detection, door-position monitoring, tower light control, audible alarms, and automatic warning activation when a door is opened during an active pressure test.
+PLC-based safety monitoring and control system developed using <strong>Unitronics UniLogic and Ladder Logic</strong> for dual CTS Sentinel iX5 pressure-decay testers. Features real-time test-state detection, door-position monitoring, test sequence monitoring, tower light control, audible alarms, and automatic warning activation when a door is opened during an active pressure test.
 </td>
 </tr>
 
